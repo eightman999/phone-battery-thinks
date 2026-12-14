@@ -1,6 +1,6 @@
 import os
 
-LINE = "Three percent left, and you open the camera. Bold. I carried your whole life today; at least let me die with the flashlight off."
+LINE = "At 3% I have one dying wish: stop opening maps, camera and TikTok at once and calling it 'just checking something quick.'"
 
 
 def main() -> None:
